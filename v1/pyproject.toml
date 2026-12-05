@@ -7,6 +7,6 @@ requires-python = ">=3.14"
 dependencies = [
     "fastapi[standard]>=0.165.0",
     "orjson>=3.13.0",
-    "pwdlib>=0.4.2",
+    "pwdlib[argon2]>=0.4.2",
     "sqlalchemy>=2.1.9",
 ]

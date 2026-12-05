@@ -1,3 +1,18 @@
+# Setup from a fresh clone
+
+Install `uv`, then run these commands from the repository root:
+
+```bash
+cd v1
+uv sync --locked
+uv run python -c 'import secrets; from pathlib import Path; Path(".env").write_text("JWT_SECRET=" + secrets.token_urlsafe(32) + "\n")'
+uv run python seed.py
+uv run python main.py
+```
+
+The `.env` file and `blog.db` are local files and are excluded from Git. Open a
+second terminal in `v1` to run tests or the k6 benchmark.
+
 # Load test data
 
 Run `uv run python seed.py` to populate `blog.db` with 10,000 users, 200,000
