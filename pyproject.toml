@@ -1,0 +1,12 @@
+[project]
+name = "event"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi[standard]>=0.165.0",
+    "orjson>=3.13.0",
+    "pwdlib>=0.4.2",
+    "sqlalchemy>=2.1.9",
+]
