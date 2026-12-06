@@ -1,0 +1,11 @@
+[project]
+name = "v2"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi[standard]>=0.165.0",
+    "orjson>=3.13.0",
+    "pwdlib[argon2]>=0.4.2",
+]
